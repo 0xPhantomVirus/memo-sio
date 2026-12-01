@@ -1,3 +1,9 @@
+---
+title : "sql.md"
+date: 2026-12-01
+draft: false
+---
+
 # Interroger une base de données
 ```sql
 SELECT nom,prenom FROM etudiant WHERE classe = 'SIO1' ORDER BY nom;
@@ -6,3 +12,9 @@ SELECT nom,prenom FROM etudiant WHERE classe = 'SIO1' ORDER BY nom;
 - [x] écrire un SELECT
 - [x] filtrer avec WHERE
 - [x] JOIN ON
+
+### De la page à la base
+```mermaid
+flowchart LR
+A[Formulaire] --> B[Script PHP] --> C[Base de données]
+```
