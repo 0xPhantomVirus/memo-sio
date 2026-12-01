@@ -4,7 +4,7 @@ Ce mémo aide les **nouveaux étudiants**. Il a été rédigé en _première ann
 ## Au sommaire
 - [Linux](linux.md)
 - [PHP](php.md)
-- SQL
+- [SQL](sql.md)
 
 ![Capture de VS Code](/image/apercu.png)
 
