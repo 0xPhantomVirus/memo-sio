@@ -6,7 +6,7 @@
 3. éxecuter le script
 
 ## Le code
-```
+```php
 <?php
 $prenom = "Alex";
 echo "Bonjour " . $prenom;
